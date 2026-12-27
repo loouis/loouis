@@ -1,6 +1,6 @@
 [![View my skills](profile-ideas/view-my-skills.png)](https://github.com/loouis/skills#readme)
 
-**[View all skills](https://github.com/loouis/skills#readme)** · [Websites I’ve built](https://loouis.co)
+**[View all skills](https://github.com/loouis/skills#readme)**
 
 **Favourite skills**
 
